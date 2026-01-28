@@ -30,6 +30,7 @@ import {
 
 import emblemLogo from "../../../assets/5b9ebfc82c947c159744d1e40ff5b7769b38796b.png";
 import textLogo from "../../../assets/ffce49a3778661691b976dfec1fcd3d73874a085.png";
+import Disclaimer from "../ui/disclaimer";
 
 // Simple Avatar replacement 
 const UserAvatar = ({ name, collapsed }: { name: string, collapsed?: boolean }) => (
@@ -255,6 +256,7 @@ export const MainLayout = ({ children, currentView, onViewChange }: { children: 
                         <div className="max-w-7xl mx-auto space-y-16">
                             {children}
                         </div>
+                        <Disclaimer variant="compact" />
                     </div>
                 </main>
             </div>

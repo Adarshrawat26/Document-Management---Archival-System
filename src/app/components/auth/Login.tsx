@@ -1,10 +1,11 @@
-import React, { useState } from 'react';
+import { Globe, Shield } from 'lucide-react';
+import { useState } from 'react';
 import { useApp, UserRole } from '../../context/AppContext';
 import { Button } from '../ui/button';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '../ui/card';
+import Disclaimer from '../ui/disclaimer';
 import { Input } from '../ui/input';
 import { Label } from '../ui/label';
-import { Shield, Globe } from 'lucide-react';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../ui/select';
 
 export const Login = () => {
@@ -105,9 +106,7 @@ export const Login = () => {
         </CardFooter>
       </Card>
 
-      <p className="mt-8 text-xs text-slate-400 max-w-sm text-center">
-        {t('auth.footer')}
-      </p>
+      <Disclaimer variant="default" />
     </div>
   );
 };
